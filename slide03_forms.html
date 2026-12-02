@@ -1,0 +1,40 @@
+<html>
+    <head>
+        <style>
+            :root{
+                --error-color: red;
+                --right-color: green;
+            }
+
+            #form1 {
+                justify-content: center;
+                align-items: center;
+                display: inline-block;
+            }
+
+            input:user-invalid,
+            textarea:user-invalid {
+                border: 2px solid var(--error-color);
+            }
+
+            input:user-valid,
+            textarea:user-valid {
+                border: 2px solid var(--right-color);
+            }
+
+            #address {
+                field-sizing: content;
+                min-height: 3.5;
+            }
+        </style>
+    </head>
+    <body>
+            <form id="form1" action="#">
+                <label for="email">Email:</label>
+                <input id="email" type="email" name="email" placeholder="Enter your email" required>
+                <label for="address">Address:</label>
+                <textarea id="address" name="address" placeholder="Enter your address" required></textarea>
+                <button>Enviar</button>
+            </form>
+    </body>
+</html>

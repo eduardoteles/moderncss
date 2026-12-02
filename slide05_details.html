@@ -1,0 +1,49 @@
+<html>
+
+<head>
+    <style>
+        :root {
+            --error-color: red;
+            --right-color: green;
+        }
+
+        details[open] {
+            border: 2px solid var(--right-color);
+        }
+
+        details[open] summary {
+            font-weight: bold;
+        }
+
+        details:not([open]) {
+            border: 2px solid var(--error-color);
+        }
+
+        [popover] {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        :popover-open {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+
+<body>
+    <details>
+        <summary>More information 1</summary>
+        <p>This is a details element. It can be used to hide or show additional information.</p>
+    </details>
+    <nav id="menu" popover>
+        <ul>
+            <li><a href="slide04_summary.html">Previous</a></li>
+            <li><a href="slide06_input.html">Next</a></li>
+        </ul>
+    </nav>
+    <button popovertarget="menu">
+        Mostrar menu
+    </button>
+</body>
+
+</html>
